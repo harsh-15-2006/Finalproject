@@ -1,0 +1,192 @@
+{
+    "auth": {
+        "login": {
+            "title": "Sign In",
+            "email_label": "Email Address",
+            "password_label": "Password",
+            "button": "Sign In",
+            "register_link": "Don't have an account? Register here",
+            "success": "Login successful",
+            "error": {
+                "invalid_credentials": "Incorrect email or password",
+                "inactive_account": "Your account is inactive"
+            }
+        },
+        "register": {
+            "title": "Create Account",
+            "email_label": "Email Address",
+            "username_label": "Username",
+            "password_label": "Password",
+            "confirm_password_label": "Confirm Password",
+            "full_name_label": "Full Name",
+            "phone_label": "Phone Number",
+            "button": "Create Account",
+            "login_link": "Already have an account? Sign in here",
+            "success": "Registration successful",
+            "error": {
+                "email_exists": "Email already registered",
+                "username_exists": "Username already taken",
+                "password_mismatch": "Passwords do not match",
+                "password_weak": "Password must be at least 8 characters"
+            }
+        },
+        "logout": "Logout",
+        "profile": "Profile",
+        "change_password": "Change Password"
+    },
+    "villages": {
+        "title": "Select Your Village",
+        "admin_subtitle": "Choose any village to view its data",
+        "user_subtitle": "Access your assigned village data",
+        "no_villages": "No villages available",
+        "contact_admin": "Please contact admin to assign a village to your account",
+        "view_dashboard": "View Dashboard",
+        "labels": {
+            "name": "Village Name",
+            "district": "District",
+            "state": "State",
+            "population": "Population",
+            "coastal_length": "Coastal Length",
+            "latitude": "Latitude",
+            "longitude": "Longitude"
+        }
+    },
+    "dashboard": {
+        "title": "Risk Assessment Dashboard",
+        "overall_risk": "Overall Risk Score",
+        "risk_categories": {
+            "low": "Low Risk",
+            "moderate": "Moderate Risk",
+            "high": "High Risk",
+            "extreme": "Extreme Risk"
+        },
+        "individual_risks": {
+            "flood": "Flood Risk",
+            "cyclone": "Cyclone Risk",
+            "rainfall": "Heavy Rainfall Risk",
+            "erosion": "Coastal Erosion Risk"
+        },
+        "environmental_data": {
+            "title": "Environmental Indicators",
+            "sea_level_rise": "Sea Level Rise",
+            "cyclone_frequency": "Cyclone Frequency",
+            "storm_surge": "Storm Surge Height",
+            "erosion_rate": "Erosion Rate",
+            "extreme_rainfall": "Extreme Rainfall Events"
+        },
+        "settlement_data": {
+            "title": "Settlement Information",
+            "population_density": "Population Density",
+            "households": "Number of Households",
+            "distance_from_shore": "Distance from Shore",
+            "infrastructure": "Infrastructure Quality"
+        },
+        "recommendations": "Safety Recommendations",
+        "evacuation_info": "Evacuation Information"
+    },
+    "predictions": {
+        "title": "7-Day Risk Predictions",
+        "subtitle": "Forecasted risk levels for the next week",
+        "daily_forecast": "Daily Forecast",
+        "risk_trend": "Risk Trend",
+        "weather_conditions": "Weather Conditions",
+        "recommendations": "Recommended Actions",
+        "days": {
+            "today": "Today",
+            "tomorrow": "Tomorrow",
+            "day_after": "Day After Tomorrow"
+        }
+    },
+    "safety": {
+        "title": "Safety Guidelines",
+        "emergency_kit": {
+            "title": "Emergency Preparedness Kit",
+            "subtitle": "Essential items you should have",
+            "items": {
+                "water": "Drinking Water (3-day supply)",
+                "food": "Non-perishable Food",
+                "first_aid": "First Aid Kit",
+                "flashlight": "Flashlight and Batteries",
+                "radio": "Battery-powered Radio",
+                "documents": "Important Documents (waterproof bag)",
+                "medicines": "Prescription Medicines",
+                "cash": "Emergency Cash",
+                "clothes": "Extra Clothing",
+                "phone": "Charged Mobile Phone"
+            }
+        },
+        "evacuation": {
+            "title": "Evacuation Procedures",
+            "when_to_evacuate": "When to Evacuate",
+            "evacuation_routes": "Evacuation Routes",
+            "shelter_locations": "Shelter Locations",
+            "what_to_bring": "What to Bring",
+            "contact_numbers": "Emergency Contact Numbers"
+        },
+        "disaster_types": {
+            "flood": {
+                "title": "Flood Safety",
+                "before": "Before a Flood",
+                "during": "During a Flood",
+                "after": "After a Flood"
+            },
+            "cyclone": {
+                "title": "Cyclone Safety",
+                "before": "Before a Cyclone",
+                "during": "During a Cyclone",
+                "after": "After a Cyclone"
+            },
+            "tsunami": {
+                "title": "Tsunami Safety",
+                "warning_signs": "Warning Signs",
+                "immediate_actions": "Immediate Actions"
+            }
+        }
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "Error occurred",
+        "success": "Success",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "add": "Add",
+        "search": "Search",
+        "filter": "Filter",
+        "back": "Back",
+        "next": "Next",
+        "previous": "Previous",
+        "confirm": "Confirm",
+        "close": "Close",
+        "select_language": "Select Language",
+        "languages": {
+            "en": "English",
+            "hi": "हिंदी",
+            "ta": "தமிழ்",
+            "te": "తెలుగు",
+            "ml": "മലയാളം"
+        }
+    },
+    "admin": {
+        "title": "Admin Panel",
+        "manage_users": "Manage Users",
+        "manage_villages": "Manage Villages",
+        "add_user": "Add New User",
+        "add_village": "Add New Village",
+        "edit_user": "Edit User",
+        "edit_village": "Edit Village",
+        "delete_confirm": "Are you sure you want to delete?",
+        "assign_village": "Assign Village to User"
+    },
+    "chatbot": {
+        "title": "Hydro Assistant",
+        "subtitle": "AI-powered coastal risk advisor",
+        "welcome": "Hello! I'm Hydro Assistant. I can help you understand coastal risks and safety measures. How can I assist you today?",
+        "placeholder": "Ask me anything...",
+        "clear_chat": "Clear Chat",
+        "suggestions_title": "Quick Questions",
+        "error_message": "I'm having trouble connecting right now. Please try again in a moment.",
+        "ai_disclaimer": "AI-powered assistant • May make mistakes"
+    }
+}
