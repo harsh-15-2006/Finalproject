@@ -1,93 +1,66 @@
-# Hydro Hub - Coastal Risk Assessment System
+# Hydro Hub
 
-Hydro Hub is a comprehensive platform for coastal risk prediction and assessment in Tamil Nadu. It provides AI-driven insights, environmental data monitoring, and settlement safety modules.
+A dashboard for coastal village risk assessment in Tamil Nadu, built with React and FastAPI.
 
-## Features
+3rd Prize at the Cryptra Hackathon.
 
-- **AI Risk Analysis**: Predictive modeling for coastal risks (0-100 scale).
-- **Interactive Map**: GIS-based visualization of village-specific risk levels.
-- **Environmental Dashboard**: Real-time tracking of wave height, sea levels, and storms.
-- **Safety Modules**: Settlement and structural safety assessments.
+## The problem
 
----
+Coastal villages face floods, cyclones and erosion, but the risk for each village is hard to compare at a glance.
 
-## 🚀 Getting Started on a New Device
+## What it does
 
-Follow these steps to clone and set up the project on your machine.
+- Scores each village from 0 to 100 using environmental and settlement indicators
+- Shows villages on an interactive map with charts
+- Shows weather data and safety information
 
+## How the score works
 
-### 1. Clone the Repository
+The score is a **weighted formula**, not a trained machine learning model:
 
-Open your terminal (PowerShell, CMD, or Bash) and run:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/Aqua-4.git
-cd Aqua-4
+```text
+overall = 0.6 x environmental score + 0.4 x settlement score
 ```
 
-### 2. Backend Setup (Python/FastAPI)
+Categories: Low (up to 25), Moderate (up to 50), High (up to 75), Extreme (above 75).
 
-1.  **Navigate to the backend directory**:
-    ```bash
-    cd backend
-    ```
-2.  **Set up a virtual environment** (recommended):
-    ```bash
-    python -m venv venv
-    # On Windows:
-    .\venv\Scripts\activate
-    # On macOS/Linux:
-    source venv/bin/activate
-    ```
-3.  **Install dependencies**:
-    ```bash
-    pip install -r requirements.txt
-    ```
-4.  **Seed the Database** (Initial data setup):
-    ```bash
-    python seed_db.py
-    ```
-5.  **Run the Backend server**:
-    ```bash
-    python run.py
-    ```
-    *The API will be available at http://localhost:8000*
+The 14-day forecast is a **simulation**: it varies the village inputs with a sine wave and random noise, then applies the same formula. It is a placeholder and must not be used for real decisions.
 
-### 3. Frontend Setup (React)
+## Run it
 
-1.  **Open a NEW terminal window** and navigate to the frontend directory:
-    ```bash
-    cd frontend
-    ```
-2.  **Install dependencies**:
-    ```bash
-    npm install
-    ```
-3.  **Start the React application**:
-    ```bash
-    npm start
-    ```
-    *The dashboard will open at http://localhost:3000*
+```bash
+git clone https://github.com/harsh-15-2006/hydro-hub.git
+cd hydro-hub/backend
+python -m venv venv
+venv\Scriptsctivate        # macOS/Linux: source venv/bin/activate
+pip install -r requirements.txt
+```
 
----
+Create `backend/.env`:
 
-## Project Structure
+```env
+DATABASE_URL=sqlite:///./hydro_hub.db
+SECRET_KEY=choose-a-long-random-value
+```
 
-- `/frontend`: React application (UI/UX)
-- `/backend`: FastAPI application (API & Logic)
-- `hydro_hub.db`: SQLite database file
+```bash
+python seed_db.py
+python run.py
+```
 
-## Tech Stack
+In a second terminal:
 
-- **Frontend**: React, Tailwind CSS, Framer Motion, Leaflet, Recharts
-- **Backend**: FastAPI, SQLAlchemy, Pydantic, Python
-- **Database**: SQLite
+```bash
+cd hydro-hub/frontend
+npm install
+npm start
+```
 
----
+## Tech stack
 
-## Verification
+React, Tailwind CSS, Leaflet, Recharts, FastAPI, SQLAlchemy, SQLite
 
-To ensure everything is working correctly:
-- Run the backend tests: `python backend/test_api.py`
-- Check API Docs: `http://localhost:8000/docs`
-- Verify the Frontend map displays village markers correctly.
+## Next steps
+
+- Replace the simulated forecast with a model trained on historical weather data
+- Add automated tests
