@@ -1,0 +1,9 @@
+# Secrets: copy the .env.example files instead
+.env
+# Python
+__pycache__/
+*.pyc
+venv/
+# Node
+node_modules/
+frontend/build/

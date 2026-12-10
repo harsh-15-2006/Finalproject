@@ -32,15 +32,14 @@ The 14-day forecast is a **simulation**: it varies the village inputs with a sin
 git clone https://github.com/harsh-15-2006/hydro-hub.git
 cd hydro-hub/backend
 python -m venv venv
-venv\Scriptsctivate        # macOS/Linux: source venv/bin/activate
+venv\Scripts\activate        # macOS/Linux: source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Create `backend/.env`:
+Copy the example settings file and set your own `SECRET_KEY`:
 
-```env
-DATABASE_URL=sqlite:///./hydro_hub.db
-SECRET_KEY=choose-a-long-random-value
+```bash
+copy .env.example .env        # macOS/Linux: cp .env.example .env
 ```
 
 ```bash
